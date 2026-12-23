@@ -1,6 +1,6 @@
 # Nintendo 3DS translation claims
 
-This is an initial catalog. Translation research is ongoing. An empty patch list does not establish that a game is untranslated.
+Claims are open. Check for unlisted projects and releases before starting a translation.
 
 Check [titles.json](titles.json) for listed games and [claims.json](claims.json) for active projects.
 Open an issue for missing games, corrections or third-party patch reports.
@@ -10,7 +10,7 @@ Open an issue for missing games, corrections or third-party patch reports.
 <!-- board:start -->
 _No active claims._
 
-Of the 355 games on the list: 307 have no English patch recorded, 18 only an unfinished one, 30 a complete English patch, and 0 are already in English.
+Of the 349 games on the list: 301 have no English patch recorded, 18 only an unfinished one, 30 a complete English patch, and 0 are already in English.
 <!-- board:end -->
 
 ## Using it
